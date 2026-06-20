@@ -1,0 +1,16 @@
+# OS-generated files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# MySQL Workbench backups and logs
+*.mwb.bak
+*.log
+
+# Environment / credential files (in case any get added later)
+.env
+*.env
